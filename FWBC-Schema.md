@@ -1,1 +1,2 @@
-![schema-capstone](https://github.com/JoshOJK/FiveWindow/assets/91496865/31da675c-c2a0-432b-a765-699093ac961b)
+
+![newcapstonschema](https://github.com/JoshOJK/FiveWindow/assets/91496865/8af72c9d-7ce6-4633-be89-2f0f344b05e9)
